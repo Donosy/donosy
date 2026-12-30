@@ -360,7 +360,7 @@ function renderLanding(d) {
       <div>
         <p><em>Donosy</em> to codzienny biuletyn z najważniejszymi wiadomościami z kraju, pisany
         hobbystycznie przez fizyków z Uniwersytetu Warszawskiego i rozsyłany e-mailem oraz przez Usenet.
-        Pierwszy numer ukazał się 2 sierpnia 1989 roku, ostatni, #6949, w sierpniu 2025.</p>
+        Pierwszy numer ukazał się 2 sierpnia 1989 roku, ostatni, #6949, 31 lipca 2025.</p>
         <p>Krótkie, tekstowe wiadomości, bez obrazków, z własnym numerem ISSN 0867-6860.
         Założył je Ksawery Stojda, a tworzyli m.in. Michał Jankowski, Michał Pawlak i Lena Białkowska,
         redaktor naczelna od 1994 roku.</p>
@@ -719,4 +719,4 @@ window.addEventListener("hashchange", route);
 route();
 
 // count in-app navigation as page views (the analytics script only counts full loads)
-window.addEventListener("hashchange", () => window.Shynet?.newPageLoad());
+window.addEventListener("hashchange", () => window.Shynet?.newPageLoad?.());
