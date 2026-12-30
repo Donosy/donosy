@@ -1,0 +1,160 @@
+*******        *****      **     **      *****        *****      **      **
+**     **    **     **    ***    **    **     **    ***   ***    **      **
+**     **    **     **    ****   **    **     **    ***           **    **
+**     **    **     **    **  *  **    **     **      *****        **  **
+**     **    **     **    **   ****    **     **          ***       ****
+**     **    **     **    **    ***    **     **    ***   ***        **
+*******        *****      **     **      *****        *****          **
+
+
+=*=*=*=*=*=*=*=*=*
+
+DZIENNIK LIBERALNY       nr 50      Czwartek, 5 pazdziernika 1989
+
+=*=*=*=*=*=*=*=*=*
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+I   Adres redakcji:                                                       I
+I                    Donosy <Gokieli@CERNVM.BITNET>          - BitNet     I
+I                    Donosy <Gokieli@CERNVM.cern.ch>                      I
+I                    VXCRNA::Gokieli "Donosy"                - DecNet     I
+I   Donosy redakcja,   ul. Zabinskiego 16 m 63                            I
+I                      02-793 Warszawa, POLAND               - Snail Mail I
+I   Redakcja:                                                             I
+I     Ryszard Gokieli (kolportaz), Michal Jankowski (redaktor dnia),      I
+I     Michal Pawlak, Ksawery Stojda (naczelny)                            I
+I   Copyright (c) 1989 by Michal Jankowski                                I
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Od redakcji
+
+Szczesliwie udalo nam sie wydac juz piecdziesiaty numer 'Donosow'. Redakcja
+zebrala sie w calosci w Warszawie (tylko kolportera pozostawilismy w
+CERNie).  Mimo zajec dydaktycznych, ktore wszyscy prowadzimy i wszelkich
+innych przeszkod, mamy nadzieje, ze uda nam sie wydawac 'Donosy' regularnie.
+Liczba czytelnikow rosnie caly czas - niedlugo przekroczy 256.  Zmusza nas to
+do kolejnych zmian w systemie dystrybucji - w najblizszym czasie nastapi
+zmiana - 'Donosy' beda rozsylane najprawdopodobniej przez ListServ'a.  Taki
+tlum czytelnikow powoduje rowniez ogromny natlok poczty redakcyjnej.
+Przyznajemy, ze przestajemy juz sobie dawac z tym rade.  Bardzo
+przepraszamy, jesli na jakies listy nie odpowiedzielismy, ale mogly nam sie
+gdzies zgubic. Bardzo prosimy o ulatwienie nam tu troche pracy: nie
+mieszanie listow do redakcji z requestami kolportazowymi, pisanie reportazy
+i listow do redakcji w sposob nadajacy sie do bezposredniego zamieszczenia w
+'Donosach', wyrazne oddzielanie fragmentow listow przeznaczonych do
+publikacji od reszty listu, podpisywanie wszystkich listow w tekscie, a nie
+tylko w headerze mailu.  Chcemy rowniez przypomniec, ze 'Donosy' sa przede
+wszystkim dziennikiem informacyjnym, a nie miejscem wymiany pogladow na
+rozne tematy.  Temu ostatniemu sluzy, goraco przez nas polecana, lista
+ListServowa: POLAND-L.  Mozna ja zasubskrybowac piszac na adres
+  ListServ@UBVM.BitNet
+mail zawierajacy tylko jedna linie:
+  SUB Poland-L  Imie Nazwisko
+(z adresow bitnetowych mozna jeszcze prosciej:
+  send ListServ@UBVM SUB Poland-L  Imie Nazwisko
+lub, w zaleznosci od komputera, 'tell' zamiast 'send')
+
+Od redakcji nalezy sie jeszcze wyjasnienie dotyczace problemu, poruszanego
+ostatnio czesto w listach do redakcji - zrodel podawanej przez nas
+informacji.  'Donosy' sa redagowane w oparciu o swieze gazety codzienne w
+Polsce: przede wszystkim o 'Gazete Wyborcza'.  Czesc informacji pochodzi z
+radia i telewizji.  Czasem korzystamy z innych gazet - glownie Zycia
+Warszawy.  Jest to uzupelniane wiadomosciami i artykulami przegladowymi z
+tygodnikow:  Gazety Bankowej, Prawa i Zycia, Tygodnika Solidarnosc.
+Dokladamy do tego wiedze ogolnodostepna i wlasne obserwacje uliczne i
+sklepowe.  Rubryka 'Gielda' oparta jest (najczesciej) o kantor Hoza rog
+Marszalkowskiej.  Poniewaz informacje (nie komentarze) najczesciej sa
+spojne, nie podajemy ich zrodel.  Jesli jakas informacja wydaje sie nam
+watpliwa, zawsze podajemy zrodlo ("w DTV powiedzieli...").  Cytowane
+komentarze rowniez zawsze podajemy wraz ze zrodlem.
+
+Zdarza sie, ze czytelnicy (mieszkajacy w Ameryce) niewlasciwie
+rozumieja nasza deklaracje w naglowku: "DZIENNIK LIBERALNY".
+Wyjasniamy, ze przymiotnika 'liberalny' uzywamy tu w znaczeniu
+tradycyjnie w Polsce przyjetym, tzn. za patrona mamy bardziej
+Smitha niz Marksa.
+
+
+
+Polityka
+
+W Warszawie przebywal (na zaproszenie Prezydenta) krol Hiszpanii, Jan Karol
+(Juan Carlos) I z malzonka. Spotykal sie z Prymasem, Walesa i Rakowskim.
+
+ZSL (PSL?) szykuje sie do zjazdu. 'Potrzebna jest silna partia chlopska o
+charakterze ogolnonarodowym'. Sposrod tendencji: socjalnodemokratycznej,
+liberalnej i komunistycznej najblizsza jest im liberalna.
+
+
+Korespondencja z Ameryki (Tomek Giebultowicz)
+
+15 listopada Walesa ma przemawiac na polaczonej sesji Senatu i Izby
+Reprezentantow. Bedzie to trzeci przypadek w historii, ze na takim
+polaczonym posiedzeniu bedzie przemawial maz stanu, nie bedacy w danym
+momencie glowa panstwa ani szefem rzadu. Poprzednicy Lecha to: markiz
+Lafayette i Winston Churchill. Ale z tego wynika, ze Lechu bedzie pierwszym
+takim, co nie ma arystokratycznego tytulu!
+
+
+Rynek
+
+Mleczarze tlumacza sie, ze 81% ceny to koszty surowca. Maslo znowu drozeje,
+juz ma byc podobno 4221 zl/kostka. Wczoraj w Warszawie bylo 3000-3300.
+Duze roznice regionalne.
+Buraki sa, cukier bedzie, ceny niejasne.
+Dolary tanieja - Warszawa 8200/8600, Wroclaw 7000/7700 (w/g 'GW').
+FSO sprzedalo 500 Polonezow po cenach oficjalnych na zamknietym przetargu
+dla 'swoich'. Wiadomosc pochodzi od dyrektora, a Rada Pracownicza mowi, ze
+bedzie robic, co im sie podoba. Nabywcy zaoszczedzili 11 Gzl.
+
+
+Imperializm
+
+Waldemar 'Major' Frydrych zamierza obwolac Jaruzelskiego
+Cesarzem Polski. "Kapral Walesa awansowal, mysle ze i generalowi
+awans sie nalezy."
+
+
+Wyjazdy zagraniczne
+
+Ruszaja kolejne pociagi z ambasady w Pradze na zachod. W ambasadzie RFN w
+Polsce doskonala organizacja: NRD-owcy ustawiaja sie rano w kolejce do
+wzniesionej w tym celu budki, sa tam rejestrowani, a nastepnie wywozeni
+autokarami do obozu przejsciowego (podobno w Jadwisinie). Po poludniu budka
+konczy dzialalnosc, zeby wznowic ja dnia nastepnego. Na ulicach wokol
+ambasady mozna tanio kupic Trabanta (500 DM).
+
+
+Kronika
+
+Zmarl senator Edmund Jan Osmanczyk (76).
+Jak sie dowiadujemy, w wypadku wraz z Kurkiem i Kaminskim zginal takze syn
+prof. Gieysztora.
+
+
+Sport
+
+Joachim Halupczok wygral takze w jezdzie kolarskiej na czas parami, wraz z
+Janem Magoszem.
+
+
+Pogoda
+
+Troszke cieplej i sympatyczniej, gzieniegdzie grzeja kaloryfery (ale w zimie
+przestana, bo nie ma wegla, elektrowni i pieniedzy).
+
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+I "Donosy" objete sa copyrightem. Regularne FORWARD-owanie      I
+I bez zgody redakcji zabronione. Dopuszczamy obrot pojedynczymi I
+I numerami archiwalnymi.                                        I
+I Warunki prenumeraty: na zyczenie.                             I
+I Dystrybucja: BitNet (inne sieci majace polaczenie z BitNetem) I
+I Osoby pragnace otrzymywac Donosy prosimy o przyslanie         I
+I zamowienia na adres 'Donosy kolportaz <Gokieli@CERNVM.BitNet>'I
+I podajac swoj adres zwrotny, w miare moznosci BitNetowy,       I
+I oraz pewne minimalne dane osobiste.  Prosimy o potwierdzenie  I
+I otrzymania pierwszego numeru, badz reklamacje w razie jego    I
+I nieuzyskania.                                                 I
+I Cena: piwo dla redakcji za miesieczna prenumerate.            I
++-+-+-+-+-+-+-+-+-+-+-+ Koniec numeru +-+-+-+-+-+-+-+-+-+-+-+-+-+

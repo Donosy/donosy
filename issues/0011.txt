@@ -1,0 +1,164 @@
+*******        *****      **     **      *****        *****      **      **
+**     **    **     **    ***    **    **     **    ***   ***    **      **
+**     **    **     **    ****   **    **     **    ***           **    **
+**     **    **     **    **  *  **    **     **      *****        **  **
+**     **    **     **    **   ****    **     **          ***       ****
+**     **    **     **    **    ***    **     **    ***   ***        **
+*******        *****      **     **      *****        *****          **
+
+
+==================
+DZIENNIK LIBERALNY       nr 11       15 sierpnia 1989
+
+==================
+
+---------------------------------------------------------------------------
+I   Adres redakcji:  pok. 11/pawilon, Hoza 69, Warsaw, POLAND  - mail     I
+I                    Donosy <WarZEUS@VXCERN.CERN.CH>           - BitNet   I
+I                    VXCERN::WarZEUS "Donosy"                  - DECNet   I
+I   Redaktor naczelny: Ksawery Stojda                                     I
+I   Warunki prenumeraty: na zamowienie (dystrybucja BitNet/DECNet)        I
+I   Cena: piwo (dobre) dla Naczelnego                                     I
+---------------------------------------------------------------------------
+
+
+
+==================
+Premier
+
+Czeslaw Kiszczak wydal wczoraj oswiadczenie.  Streszczenie:
+Jaruzelski proponowal stanowisko premiera Malinowskiemu (szefowi
+ZSL), ten jednak odmowil wobec niecheci ze strony OKP.  Teraz
+Walesa sam chce tworzyc rzad z ZSL i SD.  Kiszczak poprosi wiec
+Jaruzelskiego, zeby Jaruzelski poprosil Malinowskiego, zeby to
+Malinowski zostal premierem.
+  Adam Michnik napisal do tego komentarz (streszczenie): jest to
+kolejna proba zalatwienia sprawy przez rotacje wewnatrz
+nomenklatury.  To, ze "S" godzi sie na koalicje z ZSL i SD to
+nie znaczy, ze bedzie firmowala rzad Malinowskiego, tylko, ze w
+rzadzie Walesy (???) lub kogos z OKP Malinowski bedzie ministrem
+rolnictwa.  Jestesmy bardzo zaniepokojeni przedluzaniem przez
+PZPR kryzysu rzadowego.
+
+
+
+
+Notowania gieldowe
+
+11.AUG.89:
+Londyn: zloto 361.90 USD/tr.oz (-2.38% w ciagu tygodnia)
+Frankfurt: 1.9305 DEM/USD
+Zurich:    1.6625 SFr/USD
+Warszawa:  6800   zlp/USD (7400)  (+6.25% / tydzien; +17.25% / 2 tygodnie)
+
+
+
+
+Inflacja
+
+Drozeje poczta: listy 40 - miejscowy, 60 zamiejscowy,
+pocztowki 40, telefon 18 (automat 20), jednostka licznikowa - 18.
+
+
+
+
+
+Strajki
+
+Coraz wiecej strajkow placowych - najczesciej okazuja sie skuteczne.
+Inne regiony "S" podchwycily pomysl z Gdanska - 1 h strajki ostrzegawcze, 
+majace wymusic zmiany polityczne: Slask-17.08.89, 
+Warmia i Mazury, Malopolska - 18.08.89.
+
+
+
+
+
+Kosciol
+
+Chcialem posluchac dzis wiadomosci radiowych - zrodla do Donosow.  
+Zamiast tego wystapil ksiadz pralat (nie pamietam nazwiska).
+Rozpoczal od dlugiego wyjasnienia istoty fizycznej i duchowej 
+dziewictwa Najswietszej Marii Panny.  Logicznym i etycznym wnioskiem z
+tego bylo wprowadzenie popartego zankcja karna zakazu dokonywania 
+aborcji.  Jeszcze bardziej zbrodnicze jest uzywanie wkladek
+domacicznych - jest to morderstwo wielokrotne popelniane przy pelnym 
+lekcewazeniu ofiary.  Inne srodki antykoncepcyjne powinny tez byc
+zakazane, jednak sankcja karna tu nie jest konieczna.
+"Prawdziwy Oswiecim dzieje sie w lonach naszych kobiet, a nie tam,
+gdzie wyklocaja sie Zydzi".
+
+
+
+
+
+Co sie dzieje w LEPie? (Korespondencja wlasna z CERNu)
+
+>   Wczoraj (13/14.08) w nocy chlopcy zderzyli cos w LEP-ie
+>   OPAL ma 5 Z0, L3 - 2, Aleph - 1, Delphi ma spieprzone DAQ.
+>                                          JMP
+
+
+
+
+
+Co sie dzieje w ZEUSie (na testach)
+
+>   Wczoraj Filip zebral kalibracje komor dryfowych. Nie bylo by
+>   to nic nadzwyczanego, gdyby nie fakt ze dane zbieral
+>   transputerem z CAMAC-a przez VME, a histogramowal i
+>   zapisywal w VAX-ie. Jest no na razie osiagniecie jedyne w
+>   swoim rodzaju: nikt inny nie ma dzialajacego readoutu
+>   (chociaz ok. 10 ludzi pisze go od kilku miesiecy). Ale oni
+>   robia to elegancko....
+
+>   Jezeli chodzi o moj glowny program zbierajacy dane, to tez
+>   sukces: Wzcoraj komplety program skomplowal sie, a dzisiaj
+>   zaladowany w transputer i zapytany co robi powiedzial 
+>   (cyt.: 0x00000002 0x0000 "WAITING   ") 
+>   Co jest juz ogromnym osiagnieciem. Kolejny problem to
+>   dogadanie sie z japonczykiem (czyli prototypem GFLT) -
+>   problem polega na tym ze moge gadac tylko przez Holendrow, a
+>   jezyk VME wydaje sie byc w tych dwoch krajach uzywany
+>   zupelnie inaczej...
+
+>   Maciek zdebugowal nasz hardware, przy okazji okazalo sie ze
+>   nie jestesmy najgorsi. Oto trzy dni temu zobaczylem go jak
+>   sobie rwie wlosy z glowy, po blizszych pytaniach okazalo sie
+>   ze wlozyl jeden bufor na odwrot (tj.  zamienil wejscia i
+>   wyjscia).  Wczoraj jesnak zastalem tu Niemca rwacego sobie
+>   wlosy z brody - on wlozyl na odwrot dwa bufory w swojej
+>   plycie.
+
+
+
+
+
+
+Listy do readkcji
+
+>   Dobrze ze sa Donosy: 
+>   w miejscowej gazecie odcyfrowalem metoda slow kluczowych
+>   artykul pod niepokojacym tytulem 'Kto rzadzi w Polsce?'. Ci
+>   na zachodzie sa jednak bardzo naiwni, mysla ze jak nie ma
+>   rzadu to nikt nie rzadzi...  Bez niezaleznych wiadomosci
+>   moglbym jednak dac sie nabrac.  
+>                        Powodzenia JMP
+
+
+
+
+Kacik sportowy
+
+  stan ligi
+  Ruch, GKS, Zawisza, Zaglebie L. - po 7 pkt.
+
+  wyniki 4 kolejki I ligi:
+Wisla       - LKS          3:2 (2:0)
+Jagiellonia - Slask        1:1 (0:0)
+Motor       - Legia        0:0
+Widzew      - Zaglebie L.  0:1 (0:0)
+Gornik      - Olimpia      3:1 (2:0)
+Stal        - Zaglebie S.  0:2 (0:1)
+Lech        - Zawisza      1:5 (1:1)
+Ruch        - GKS          0:3 (0:2)
