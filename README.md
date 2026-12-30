@@ -20,6 +20,8 @@ rozsyłany e-mailem/Usenetem od #1 (2 sierpnia 1989) do #6949 (31 lipca
 Pawlaka o pierwszych latach, kiedy w Polsce nie było jeszcze węzłów sieci.
 Dedykacja dla Leny jest w [`DEDICATION.md`](DEDICATION.md).
 
+**Czytaj online: <https://donosy.htsh.pl/>**
+
 To repozytorium zbiera **wszystkie** numery, żeby nie zniknęły z sieci, i daje
 do nich przeglądarkę do wygodnego czytania (patrz niżej).
 
@@ -45,8 +47,17 @@ budowania po stronie serwera:
   i **Dedykacja** (`#/doc/history`, `#/doc/team`, `#/doc/dedication`);
 - przełącznik motywu ciemny/jasny w prawym górnym rogu.
 
-Działa lokalnie: wystarczy odpalić dowolny statyczny serwer w katalogu repo
-(np. `python3 -m http.server`) i otworzyć `index.html`.
+Najprościej czytać online: <https://donosy.htsh.pl/>.
+
+Kopia lokalna:
+
+```sh
+git clone https://github.com/donosy/donosy.git
+cd donosy
+python3 -m http.server
+```
+
+a potem <http://localhost:8000/>.
 
 Wyszukiwanie działa po stronie klienta na podstawie indeksu odwróconego
 (`search.json`, ~19 MB, ~6 MB po kompresji): bez rozróżniania polskich
@@ -104,6 +115,10 @@ Obrykowi**, który przez lata był subskrybentem listy
 `donosy-l`, zachował swoją skrzynkę pocztową z numerami i udostępnił ją temu
 archiwum: 618 numerów odzyskanych z #6192–#6949, które nie przetrwały nigdzie
 indziej.
+
+## Statystyki
+
+Zbieramy statystyki odwiedzin strony, bez ciasteczek.
 
 ## Prawa autorskie
 

@@ -717,3 +717,6 @@ async function route() {
 
 window.addEventListener("hashchange", route);
 route();
+
+// count in-app navigation as page views (the analytics script only counts full loads)
+window.addEventListener("hashchange", () => window.Shynet?.newPageLoad());
